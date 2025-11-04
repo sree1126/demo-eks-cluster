@@ -4,4 +4,3 @@ variable main_region{
 variable aws_provider_version{
     default = "~> 5.99.1"
 }
-
